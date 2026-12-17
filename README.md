@@ -471,3 +471,9 @@ julia --project=adapters/julia -e 'using ChenSignatures'
 - **chen-signatures:** Python bindings for ChenSignatures.jl
 - **iisignature:** [GitHub](https://github.com/bottler/iisignature)
 - **pysiglib:** [GitHub](https://github.com/crispitagorico/pysiglib)
+
+---
+
+## License
+
+MIT, see [LICENSE](./LICENSE).
