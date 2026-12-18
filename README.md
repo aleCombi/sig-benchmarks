@@ -1,4 +1,17 @@
-# Signature Method Benchmark Suite
+# Signature Method Benchmark Suite (archived)
+
+**This repository is archived. The benchmarks moved to ChenSignatures.jl:**
+
+- **Latest results:** <https://aleCombi.github.io/ChenSignatures.jl/benchmarks/>,
+  ChenSignatures.jl against chen-signatures, pySigLib, iisignature and
+  sigkernel, on CPU every week and on each release, and on GPU with each release.
+- **The harness:** [ChenSignatures.jl's `benchmark/`](https://github.com/aleCombi/ChenSignatures.jl/tree/master/benchmark),
+  the same orchestrator and adapters design, grown from this one.
+
+What follows is the README as it was, for the runs kept here.
+
+---
+
 
 Performance benchmarking suite for signature computation libraries with **strict isolation** and **methodological fairness**.
 
